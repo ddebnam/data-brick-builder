@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Brick Builder Versions</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #172033;
+        --muted: #5b6578;
+        --line: #dbe5f2;
+        --blue: #3c7df0;
+        --yellow: #ffd166;
+        --green: #2fbf71;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        color: var(--ink);
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background:
+          linear-gradient(90deg, rgba(23, 32, 51, 0.04) 1px, transparent 1px),
+          linear-gradient(0deg, rgba(23, 32, 51, 0.04) 1px, transparent 1px),
+          linear-gradient(135deg, #f7fbff 0%, #eef8f6 50%, #fff9e8 100%);
+        background-size: 28px 28px, 28px 28px, auto;
+      }
+
+      main {
+        width: min(1040px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 56px 0;
+      }
+
+      .hero {
+        margin-bottom: 24px;
+      }
+
+      .eyebrow {
+        color: var(--blue);
+        font-size: 0.78rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        max-width: 760px;
+        margin: 8px 0 16px;
+        font-size: clamp(2.4rem, 7vw, 5rem);
+        line-height: 1;
+      }
+
+      p {
+        max-width: 720px;
+        color: var(--muted);
+        font-size: 1.08rem;
+        line-height: 1.65;
+      }
+
+      .versions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      article {
+        display: grid;
+        gap: 16px;
+        min-height: 320px;
+        padding: 24px;
+        border: 2px solid var(--line);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.9);
+        box-shadow: 0 16px 36px rgba(23, 32, 51, 0.12);
+      }
+
+      article strong {
+        display: inline-grid;
+        width: 54px;
+        height: 54px;
+        place-items: center;
+        border: 2px solid var(--ink);
+        border-radius: 8px;
+        background: var(--yellow);
+        box-shadow: 0 5px 0 var(--ink);
+      }
+
+      h2 {
+        margin: 0;
+        font-size: 1.6rem;
+      }
+
+      a {
+        display: inline-flex;
+        width: fit-content;
+        align-items: center;
+        min-height: 46px;
+        padding: 12px 16px;
+        border: 2px solid var(--ink);
+        border-radius: 8px;
+        color: var(--ink);
+        font-weight: 900;
+        text-decoration: none;
+        background: var(--yellow);
+        box-shadow: 0 4px 0 var(--ink);
+      }
+
+      a:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 0 var(--ink);
+      }
+
+      .v2 strong {
+        background: #daf8e7;
+      }
+
+      @media (max-width: 760px) {
+        .versions {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Data Brick Builder</div>
+        <h1>SQL data discovery as a buildable learning game.</h1>
+        <p>
+          Compare the first guided prototype with the tactile V2 version that turns
+          source tables, joins, columns, and SQL clauses into build sets.
+        </p>
+      </section>
+
+      <section class="versions" aria-label="Data Brick Builder versions">
+        <article>
+          <strong>V1</strong>
+          <h2>Guided Click Prototype</h2>
+          <p>
+            The original version proves the lesson flow with selectable table bricks,
+            coach feedback, hints, and a final SQL reveal.
+          </p>
+          <a href="./v1/">Open V1 Demo</a>
+        </article>
+
+        <article class="v2">
+          <strong>V2</strong>
+          <h2>Tactile Build-Set Version</h2>
+          <p>
+            The polished version adds themed build sets, drag-and-drop pieces,
+            a join bridge, a report wall, and a final SQL train.
+          </p>
+          <a href="./v2/">Open V2 Demo</a>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
